@@ -25,7 +25,7 @@ const scents = {
 
         code: "ISN001",
 
-        collection: "premium",
+        collection: "signature",
 
         image: "https://i.imgur.com/5keWiJ0.jpeg",
 
@@ -133,7 +133,7 @@ const scents = {
 
         code: "ISN004",
 
-        collection: "premium",
+        collection: "signature",
 
         image: "https://i.imgur.com/74hNXKh.png",
 
@@ -169,7 +169,7 @@ const scents = {
 
         code: "ISN005",
 
-        collection: "premium",
+        collection: "signature",
 
         image: "https://i.imgur.com/zZILjvW.jpeg",
 
@@ -205,7 +205,7 @@ const scents = {
 
         code: "ISN006",
 
-        collection: "premium",
+        collection: "signature",
 
         image: "https://i.imgur.com/hK19BWk.jpeg",
 
@@ -277,7 +277,7 @@ const scents = {
 
         code: "ISN008",
 
-        collection: "premium",
+        collection: "signature",
 
         image: "https://i.imgur.com/Aj7YZJ6.jpeg",
 
@@ -349,7 +349,7 @@ const scents = {
 
         code: "ISN010",
 
-        collection: "premium",
+        collection: "signature",
 
         image: "https://i.imgur.com/wyjAwDm.jpeg",
 
@@ -373,6 +373,294 @@ const scents = {
 
         bestFor:
             "Nightlife, parties, romantic dates, and evening events, especially in cooler weather. Its mint, green apple, and lemon notes bring a fresh opening, while vanilla, tonka bean, and cedarwood add a sweet, warm, and bold finish. Wearer reviews commonly favor it for nights out and occasions when you want to stand out."
+
+},
+
+
+    /* ======================================
+       ISN011
+    ====================================== */
+
+    ISN011: {
+
+        code: "ISN011",
+
+        collection: "luxuriousvibe",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Spell On You",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN012
+    ====================================== */
+
+    ISN012: {
+
+        code: "ISN012",
+
+        collection: "luxuriousvibe",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Matiere Noire",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN013
+    ====================================== */
+
+    ISN013: {
+
+        code: "ISN013",
+
+        collection: "luxuriousvibe",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Les Sables Roses",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN014
+    ====================================== */
+
+    ISN014: {
+
+        code: "ISN014",
+
+        collection: "luxuriousvibe",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Imagination",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN015
+    ====================================== */
+
+    ISN015: {
+
+        code: "ISN015",
+
+        collection: "luxuriousvibe",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Pacific Chill",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN016
+    ====================================== */
+
+    ISN016: {
+
+        code: "ISN016",
+
+        collection: "luxuriousvibe",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Ombre Nomade",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN017
+    ====================================== */
+
+    ISN017: {
+
+        code: "ISN017",
+
+        collection: "signature",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "Black",
+
+        bestFor:
+            "[placeholder]"
+
+},
+
+
+    /* ======================================
+       ISN018
+    ====================================== */
+
+    ISN018: {
+
+        code: "ISN018",
+
+        collection: "signature",
+
+        image: "[image link]",
+
+        description:
+            "[placeholder]",
+
+        fragranceFamily:
+            " •  • ",
+
+        topNotes:
+            " •  •  • ",
+
+        heartNotes:
+            " •  • ",
+
+        baseNotes:
+            " •  • ",
+
+        inspiration:
+            "BR 540",
+
+        bestFor:
+            "[placeholder]"
 
     }
 
