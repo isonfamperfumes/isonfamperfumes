@@ -387,7 +387,7 @@ const scents = {
 
         collection: "luxuriousvibe",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/sBNlg6a.png",
 
         description:
             "[placeholder]",
@@ -423,7 +423,7 @@ const scents = {
 
         collection: "luxuriousvibe",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/w1Ve1ai.png",
 
         description:
             "[placeholder]",
@@ -459,7 +459,7 @@ const scents = {
 
         collection: "luxuriousvibe",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/X7me5PO.jpeg",
 
         description:
             "[placeholder]",
@@ -495,7 +495,7 @@ const scents = {
 
         collection: "luxuriousvibe",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/U98YTVh.png",
 
         description:
             "[placeholder]",
@@ -531,7 +531,7 @@ const scents = {
 
         collection: "luxuriousvibe",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/HcDY7oU.jpeg",
 
         description:
             "[placeholder]",
@@ -567,7 +567,7 @@ const scents = {
 
         collection: "luxuriousvibe",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/F58kW99.jpeg",
 
         description:
             "[placeholder]",
@@ -603,7 +603,7 @@ const scents = {
 
         collection: "signature",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/KCC4PUQ.png",
 
         description:
             "[placeholder]",
@@ -639,7 +639,7 @@ const scents = {
 
         collection: "signature",
 
-        image: "[image link]",
+        image: "https://i.imgur.com/ER3TgOO.png",
 
         description:
             "[placeholder]",
