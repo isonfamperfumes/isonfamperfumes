@@ -328,9 +328,9 @@ body {
 }
 
 
-/* PREMIUM COLLECTION IMAGE */
+/* SIGNATURE COLLECTION IMAGE */
 
-.preview-premium {
+.preview-signature {
     background-image:
         linear-gradient(
             180deg,
@@ -341,10 +341,24 @@ body {
 }
 
 
+/* LUXURIOUS VIBE COLLECTION IMAGE */
+
+.preview-luxuriousvibe {
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(15, 15, 15, 0.15) 0%,
+            rgba(15, 15, 15, 0.50) 100%
+        ),
+        url("[imagelink]");
+}
+
+
 /* TEXT OVER THE IMAGES */
 
 .preview-dubai span,
-.preview-premium span {
+.preview-luxuriousvibe span,
+.preview-signature span {
     color: #ffffff;
     font-size: 30px;
     letter-spacing: 10px;
@@ -456,7 +470,7 @@ body {
     background-repeat: no-repeat;
 }
 
-.premium-hero {
+.signature-hero {
     background-image:
         linear-gradient(
             90deg,
@@ -466,6 +480,21 @@ body {
             rgba(20, 15, 10, 0.50) 100%
         ),
         url("https://i.imgur.com/b423CLe.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.luxuriousvibe-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(20, 15, 10, 0.88) 0%,
+            rgba(20, 15, 10, 0.65) 40%,
+            rgba(20, 15, 10, 0.35) 75%,
+            rgba(20, 15, 10, 0.50) 100%
+        ),
+        url("https://i.imgur.com/WExP2ao.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
