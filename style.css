@@ -347,8 +347,8 @@ body {
     background-image:
         linear-gradient(
             180deg,
-            rgba(15, 15, 15, 0.15) 0%,
-            rgba(15, 15, 15, 0.50) 100%
+            rgba(25, 20, 15, 0.15) 0%,
+            rgba(25, 20, 15, 0.40) 100%
         ),
         url("https://i.imgur.com/sBNlg6a.png");
 }
