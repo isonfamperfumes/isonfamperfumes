@@ -735,8 +735,9 @@ function renderCollection() {
                     <p class="eyebrow dark">
                         ${collection === "dubai"
                             ? "DUBAI SCENTS"
-                            : "SIGNATURE SCENTS"
-                            : "LUXURIOUS VIBE"}
+                            : collection === "luxuriousvibe"
+                                ? "LUXURIOUS VIBE"
+                                : "SIGNATURE SCENTS"}
                     </p>
 
 
