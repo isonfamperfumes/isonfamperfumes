@@ -390,25 +390,25 @@ const scents = {
         image: "https://i.imgur.com/sBNlg6a.png",
 
         description:
-            "[placeholder]",
+            "A delicate and enchanting floral fragrance blending elegant iris, romantic rose, and luminous jasmine for a soft, powdery, and irresistibly feminine scent.",
 
         fragranceFamily:
-            " •  • ",
+            "Powdery • Floral • Romantic",
 
         topNotes:
-            " •  •  • ",
+            "powdery • violet • floral",
 
         heartNotes:
-            " •  • ",
+            "iris • rose • fruity",
 
         baseNotes:
-            " •  • ",
+            "musky • white floral • earthy",
 
         inspiration:
             "Spell On You",
 
         bestFor:
-            "[placeholder]"
+            "Best for romantic dates, elegant daytime outings, and occasions when you want to smell feminine, soft, and effortlessly sophisticated."
 
 },
 
@@ -426,25 +426,25 @@ const scents = {
         image: "https://i.imgur.com/w1Ve1ai.png",
 
         description:
-            "[placeholder]",
+            "A mysterious blend of rich oud, juicy blackcurrant, and delicate white florals, creating a sophisticated fragrance with a dark, elegant, and captivating character.",
 
         fragranceFamily:
-            " •  • ",
+            "Woody • Floral • Fruity",
 
         topNotes:
-            " •  •  • ",
+            "floral • rose • oud • fruity",
 
         heartNotes:
-            " •  • ",
+            "amber • fresh	yellow • floral",
 
         baseNotes:
-            " •  • ",
+            "warm spicy • aquatic • balsamic",
 
         inspiration:
             "Matiere Noire",
 
         bestFor:
-            "[placeholder]"
+            "Best for evening events, elegant dinners, formal occasions, and romantic nights when you want to smell mysterious, luxurious, and sophisticated."
 
 },
 
@@ -462,25 +462,25 @@ const scents = {
         image: "https://i.imgur.com/X7me5PO.jpeg",
 
         description:
-            "[placeholder]",
+            "A luxurious blend of velvety roses, rich oud, and warm ambergris, creating a bold, sensual, and sophisticated fragrance with an alluring oriental character.",
 
         fragranceFamily:
-            " •  • ",
+            "Floral • Woody • Spicy",
 
         topNotes:
-            " •  •  • ",
+            "rose • oud • amber • warm spicy",
 
         heartNotes:
-            " •  • ",
+            "animalic • metallic • floral",
 
         baseNotes:
-            " •  • ",
+            "leather • balsamic • tobacco",
 
         inspiration:
             "Les Sables Roses",
 
         bestFor:
-            "[placeholder]"
+            "Best for formal evenings, romantic dinners, special occasions, and elegant night outings when you want to smell luxurious, bold, and captivating."
 
 },
 
@@ -498,25 +498,25 @@ const scents = {
         image: "https://i.imgur.com/U98YTVh.png",
 
         description:
-            "[placeholder]",
+            "A vibrant blend of sparkling bergamot, invigorating ginger, and rich black tea, creating a refreshing yet sophisticated fragrance with a clean, warm, and captivating finish.",
 
         fragranceFamily:
-            " •  • ",
+            "Citrus • Fresh • Aromatic",
 
         topNotes:
-            " •  •  • ",
+            "citrus",
 
         heartNotes:
-            " •  • ",
+            "fresh spicy • fresh",
 
         baseNotes:
-            " •  • ",
+            "green • amber",
 
         inspiration:
             "Imagination",
 
         bestFor:
-            "[placeholder]"
+            "Best for everyday wear, office days, daytime outings, travel, and casual gatherings when you want to smell fresh, clean, confident, and effortlessly luxurious."
 
 },
 
@@ -534,25 +534,25 @@ const scents = {
         image: "https://i.imgur.com/HcDY7oU.jpeg",
 
         description:
-            "[placeholder]",
+            "A refreshing blend of juicy blackcurrant, zesty citron, and invigorating mint, creating a vibrant and uplifting fragrance with a crisp, clean, and revitalizing finish.",
 
         fragranceFamily:
-            " •  • ",
+            "Fruity • Citrus • Aromatic",
 
         topNotes:
-            " •  •  • ",
+            "citrus • fresh spicy",
 
         heartNotes:
-            " •  • ",
+            "aromatic • green",
 
         baseNotes:
-            " •  • ",
+            "fruity • sweet",
 
         inspiration:
             "Pacific Chill",
 
         bestFor:
-            "[placeholder]"
+            "Best for hot summer days, outdoor activities, vacations, casual outings, and everyday wear when you want to smell refreshing, clean, energetic, and effortlessly cool."
 
 },
 
@@ -570,25 +570,25 @@ const scents = {
         image: "https://i.imgur.com/F58kW99.jpeg",
 
         description:
-            "[placeholder]",
+            "A captivating blend of deep oud, smoky incense, and sweet raspberry with warm benzoin, creating an intense, mysterious, and luxurious fragrance with an unforgettable oriental character.",
 
         fragranceFamily:
-            " •  • ",
+            "Woody • Smoky • Spicy",
 
         topNotes:
-            " •  •  • ",
+            "amber • warm spicy • oud • smoky",
 
         heartNotes:
-            " •  • ",
+            "rose • woody • leather",
 
         baseNotes:
-            " •  • ",
+            "fruity • balsamic • sweet",
 
         inspiration:
             "Ombre Nomade",
 
         bestFor:
-            "[placeholder]"
+            "Best for formal evening events, luxurious dinners, special celebrations, and sophisticated night outings when you want to smell bold, mysterious, powerful, and unforgettable."
 
 },
 
@@ -606,25 +606,25 @@ const scents = {
         image: "https://i.imgur.com/KCC4PUQ.png",
 
         description:
-            "[placeholder]",
+            "A bold, seductive, and effortlessly masculine scent with a warm, spicy freshness that exudes confidence and modern sophistication.",
 
         fragranceFamily:
-            " •  • ",
+            "Woody • Aromatic • Spicy",
 
         topNotes:
-            " •  •  • ",
+            "woody • aromatic • ozonic • aquatic",
 
         heartNotes:
-            " •  • ",
+            "fresh spicy • warm spicy • sweet",
 
         baseNotes:
-            " •  • ",
+            "lavender • musky • chocolate",
 
         inspiration:
             "Black",
 
         bestFor:
-            "[placeholder]"
+            "Best for casual evening dates, dinner outings, weekend gatherings, and relaxed social events when you want to smell fresh, masculine, confident, and subtly seductive."
 
 },
 
@@ -642,25 +642,25 @@ const scents = {
         image: "https://i.imgur.com/ER3TgOO.png",
 
         description:
-            "[placeholder]",
+            "A luxurious, captivating, and effortlessly elegant scent with airy sweetness and warm amber notes that leaves an unforgettable, sophisticated impression.",
 
         fragranceFamily:
-            " •  • ",
+            "Amber • Woody • Floral",
 
         topNotes:
-            " •  •  • ",
+            "amber • almond • warm spicy • woody",
 
         heartNotes:
-            " •  • ",
+            "animalic • musky • brown sugar",
 
         baseNotes:
-            " •  • ",
+            "nutty • fruity • metallic • white floral",
 
         inspiration:
-            "BR 540",
+            "BCRT 540",
 
         bestFor:
-            "[placeholder]"
+            "Best for special occasions, elegant evening events, romantic dates, weddings, and upscale gatherings when you want to smell luxurious, captivating, and effortlessly unforgettable."
 
     }
 
