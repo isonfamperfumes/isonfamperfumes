@@ -853,3 +853,55 @@ document.addEventListener(
     "DOMContentLoaded",
     renderCollection
 );
+
+/* =================================
+   ISONFAM CHRISTMAS SNOW EFFECT
+================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Prevent duplicate snow containers
+    if (document.querySelector(".snow-container")) return;
+
+    // Create snow container
+    const snowContainer = document.createElement("div");
+    snowContainer.className = "snow-container";
+    snowContainer.setAttribute("aria-hidden", "true");
+
+    // Number of snowflakes
+    const snowCount = 35;
+
+    for (let i = 0; i < snowCount; i++) {
+
+        const snowflake = document.createElement("span");
+
+        // Random snowflake appearance
+        const symbols = ["❄", "❅", "❆", "✧", "•"];
+
+        snowflake.innerHTML =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        snowflake.style.left = Math.random() * 100 + "%";
+
+        snowflake.style.animationDuration =
+            (8 + Math.random() * 12) + "s";
+
+        snowflake.style.animationDelay =
+            (Math.random() * 10) + "s";
+
+        snowflake.style.fontSize =
+            (8 + Math.random() * 12) + "px";
+
+        snowflake.style.opacity =
+            (0.3 + Math.random() * 0.5);
+
+        snowflake.style.animationName = "snowfall";
+        snowflake.style.animationTimingFunction = "linear";
+        snowflake.style.animationIterationCount = "infinite";
+
+        snowContainer.appendChild(snowflake);
+    }
+
+    document.body.appendChild(snowContainer);
+
+});
