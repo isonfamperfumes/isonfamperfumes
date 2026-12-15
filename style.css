@@ -1329,3 +1329,55 @@ footer > p {
 
 }
 
+
+/* =================================
+   CHRISTMAS SNOW ANIMATION
+================================= */
+
+.snow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 9999;
+}
+
+.snow-container span {
+    position: absolute;
+    top: -25px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+    user-select: none;
+
+    animation-name: snowfall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+
+    0% {
+        transform: translateY(-25px) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+    }
+
+}
+
+/* Reduce animation for accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .snow-container {
+        display: none;
+    }
+}
+
